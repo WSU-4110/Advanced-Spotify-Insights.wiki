@@ -14,3 +14,5 @@ This page describes the step-by-step instructions to build, configure, and run o
 * cd .\advanced-spotify-insights\
 ### Install dependencies
 * pnpm i
+### Start the Server
+* pnpm run dev
