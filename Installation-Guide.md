@@ -7,10 +7,10 @@ This page describes the step-by-step instructions to build, configure, and run o
 * Git
 ## 2. Initial Setup
 Create a workspace using the terminal.
-**mkdir workspace**
-**cd workspace**
+* **mkdir workspace**
+* **cd workspace**
 Clone the Repo
-**git clone https://github.com/WSU-4110/Advanced-Spotify-Insights**
-**cd .\advanced-spotify-insights\**
+* **git clone https://github.com/WSU-4110/Advanced-Spotify-Insights**
+* **cd .\advanced-spotify-insights\**
 Install dependencies
-**pnpm i**
+* **pnpm i**
