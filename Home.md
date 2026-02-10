@@ -13,5 +13,5 @@ Advanced Spotify Insights is a web application that links music taste to persona
 * Backend -
 * Deployment -
 ## Wiki Sections
-### Installation Guide
-### Sprint Documentation
+### [Installation Guide](https://github.com/WSU-4110/Advanced-Spotify-Insights/wiki/Installation-Guide)
+### [Sprint Documentation](https://github.com/WSU-4110/Advanced-Spotify-Insights/wiki/Sprint-Documentation)
