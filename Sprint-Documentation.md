@@ -38,6 +38,29 @@ Establishing team roles and responsibilities
 
 ## Scrum Meeting 1 - 2/4/26 
 ## Retrospective
+Sprint 1 Retrospective: 
+
+Team Member: 
+
+Jordan Cruz 
+Start Doing: Begin refining quiz structure and connecting MBTI logic to UI components.  
+
+Kevin Hin 
+Start Doing: Standardize UI components and improve overall layout consistency across pages.  
+
+Shane Whalen 
+Start Doing: Begin implementing Spotify service logic beyond planning phase.  
+
+Nipun Sanagapalli 
+Start Doing: Continue developing authentication flow and begin integrating protected routes.  
+
+Group: 
+
+Continue Doing: Strong collaboration and steady progress on foundational features such as UI and project setup.  
+
+Stop Doing: Relying too heavily on placeholder logic without planning integration with real data sources 
+
+ 
 # Sprint 2
 ## Planning Meeting
 Sprint 2 Plan 
@@ -92,6 +115,28 @@ Ensuring quiz results mapped correctly to personality types
 
 ## Scrum Meeting 
 ## Retrospective
+Sprint 2 Retrospective 
+
+Team Members: 
+
+Jordan Cruz 
+Start Doing: Improve handling of quiz edge cases and ensure accurate MBTI result calculation.  
+
+Kevin Hin 
+Start Doing: Refine recommendation logic and improve handling of Spotify API responses.  
+
+Shane Whalen 
+Start Doing: Strengthen integration between Spotify service and frontend components.  
+
+Nipun Sanagapalli 
+Start Doing: Improve session handling and ensure secure authentication across all pages.  
+
+Group: 
+
+Continue Doing: Effective division of responsibilities and steady feature development across the team.  
+
+Stop Doing: Delaying testing of integrated features until late in development. 
+
 # Sprint3
 ## Planning Meeting
 Sprint 3 Plan 
@@ -148,3 +193,24 @@ Preparing project for submission
 
 ## Scrum Meeting
 ## Retrospective
+Sprint 3 Retrospective (WE’VE GOT THIS GUYS) 
+
+Team Members: 
+
+Jordan Cruz 
+Start Doing: Focus on UI polish and ensure consistent styling across all pages and screen sizes.  
+
+Kevin Hin 
+Start Doing: Continue improving performance and handling of edge cases in API-driven features.  
+
+Shane Whalen 
+Start Doing: Optimize data flow and improve reliability of API communication.  
+
+Nipun Sanagapalli 
+Start Doing: Enhance authentication reliability and improve user session experience.  
+
+Group: 
+
+Continue Doing: Strong teamwork and consistent communication throughout final feature integration.  
+
+Stop Doing: Making last-minute large changes that introduce avoidable bugs. 
