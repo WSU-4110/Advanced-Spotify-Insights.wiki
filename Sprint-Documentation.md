@@ -36,7 +36,138 @@ Setting up GitHub workflow (branches, pull requests, merging)
 
 Establishing team roles and responsibilities 
 
-## Scrum Meeting 1 - 2/4/26 
+## Scrum Meeting 1
+Scrum Meeting 1 – 2/11/26 
+
+Attendance: 
+Jordan 
+Shane 
+Kevin 
+Ofona 
+Nipun 
+
+Items: 
+Project kickoff 
+Repo setup 
+Initial feature assignments 
+
+Updates: 
+Kevin: 
+
+Initialized Next.js project and repo structure  
+
+Shane: 
+
+Started artist page with placeholder data  
+
+General Updates: 
+
+First meeting after project start  
+
+Roles and FR assignments being established  
+
+Obstacles: 
+
+Learning new tools (Next.js, project structure) 
+
+ 
+## Scrum Meeting 2
+Scrum Meeting 2 – 2/25/26 
+
+Attendance: 
+Jordan 
+Shane 
+Kevin 
+Nipun 
+
+Items: 
+Theme, aesthetic, naming 
+Assignment 3 
+General updates 
+
+Theme: 
+
+Must support 16 MBTI personalities  
+
+Ideas explored:  
+
+Archetypes  
+
+Aquatic creatures (chosen direction)  
+
+Insects  
+
+Musical instruments  
+
+Space  
+
+Naming: 
+
+Aquatic Musical Personality Insights (AMPI)  
+
+Leads into SeaSpot concept  
+
+Assignment 3: 
+
+Use case diagram (User, Server)  
+
+Individual use case stories  
+
+Activity diagram (2 swimlanes)  
+
+Updates: 
+Jordan: 
+
+Waiting on theme to continue UI  
+
+Shane: 
+
+Researching Spotify API  
+
+Obstacles: 
+
+Theme indecision (resolved this meeting)  
+
+API unfamiliarity 
+
+## Scrum Meeting 3
+
+Scrum Meeting 3 – 3/11/26 
+
+Attendance: 
+Jordan 
+Shane 
+Kevin 
+Nipun 
+
+Items: 
+UI development 
+Quiz system start 
+Navbar and layout 
+
+Updates: 
+Jordan: 
+
+Began homepage styling and backgrounds  
+
+Kevin: 
+
+Built navbar and improved layout consistency  
+
+Shane: 
+
+Fixed UI issues on artist/song cards  
+
+General Updates: 
+
+UI becoming more structured  
+
+Theme starting to be applied  
+
+Obstacles: 
+
+Styling consistency across pages 
+
 ## Retrospective
 Sprint 1 Retrospective: 
 
@@ -113,7 +244,109 @@ Managing authentication flow
 
 Ensuring quiz results mapped correctly to personality types 
 
-## Scrum Meeting 
+## Scrum Meeting 4
+Scrum Meeting 4 – 3/18/26 
+
+Attendance: 
+Jordan 
+Shane 
+Kevin 
+Nipun 
+
+Items: 
+Quiz system 
+Authentication 
+Spotify service 
+
+Updates: 
+Jordan: 
+
+Implemented quiz structure and MBTI logic  
+
+Nipun: 
+
+Added Google authentication  
+
+Implemented login/logout and protected routes  
+
+General Updates: 
+
+Core functionality beginning to form  
+
+Pages now gated behind authentication  
+
+Obstacles: 
+
+Connecting authentication to frontend navigation  
+
+Understanding Spotify API 
+
+## Scrum Meeting 5
+Scrum Meeting 5 – 3/25/26 
+
+Attendance: 
+Jordan 
+Shane 
+Kevin 
+Nipun 
+
+Items: 
+Feature development 
+Spotify service integration 
+Quiz completion 
+
+Updates: 
+Jordan: 
+
+Completed quiz questions and scoring system  
+
+Shane: 
+
+Created SpotifyService and connected it to pages  
+
+General Updates: 
+
+Quiz and API exist but are not fully integrated  
+
+Navigation expanding (recents page added)  
+
+Obstacles: 
+
+Integration between quiz results and API 
+
+## Scrum Meeting 6
+Scrum Meeting 6 – 4/1/26 
+
+Attendance: 
+Jordan 
+Shane 
+Kevin 
+Nipun 
+
+Items: 
+Feature integration 
+Authentication improvements 
+UI fixes 
+
+Updates: 
+Kevin: 
+
+Continued UI improvements across pages  
+
+Nipun: 
+
+Improved authentication handling and session logic  
+
+General Updates: 
+
+App functionality mostly complete but still rough  
+
+Focus shifting to integration  
+
+Obstacles: 
+
+Debugging feature interactions 
+
 ## Retrospective
 Sprint 2 Retrospective 
 
@@ -191,7 +424,80 @@ Improving user experience
 
 Preparing project for submission 
 
-## Scrum Meeting
+## Scrum Meeting 7
+Scrum Meeting 7 – 4/8/26 
+
+Attendance: 
+Jordan 
+Shane 
+Kevin 
+Nipun 
+
+Items: 
+Final features 
+Recommendations 
+Bug fixes 
+
+Updates: 
+Kevin: 
+
+Implemented MBTI-based recommendations  
+
+Connected Spotify API fetching  
+
+Jordan: 
+
+Fixed quiz bugs and improved results logic  
+
+General Updates: 
+
+Major systems now working together  
+
+Application close to completion  
+
+Obstacles: 
+
+Handling API edge cases and undefined values 
+
+ 
+## Scrum Meeting 8
+
+Scrum Meeting 8 – 4/15/26 
+
+Attendance: 
+Jordan 
+Shane 
+Kevin 
+Nipun 
+
+Items: 
+Final polish 
+UI improvements 
+Project readiness 
+
+Updates: 
+Jordan: 
+
+Added final insight images  
+
+Improved UI consistency  
+
+Nipun: 
+
+Added initial share functionality  
+
+General Updates: 
+
+All major features implemented (quiz, authentication, Spotify integration)  
+
+Transitioning into polish phase  
+
+Obstacles: 
+
+Minor UI inconsistencies  
+
+Final bug fixes 
+
 ## Retrospective
 Sprint 3 Retrospective (WE’VE GOT THIS GUYS) 
 
