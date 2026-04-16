@@ -5,7 +5,7 @@ Sprint 1 Plan
 Tasks: 
 
 Jordan Cruz: 
-FR2: Initial UI Styling and Layout (Home page, backgrounds, overall theme setup) 
+FR2: Initial UI Styling and Layout (Home page, backgrounds, overall theme setup)
 FR4: Quiz System Structure 
 
 Kevin Hin: 
